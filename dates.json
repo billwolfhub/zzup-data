@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -116,7 +116,7 @@
     "glitchlooper": {"added": "2022-04-03", "updated": "2022-03-31", "commit": "140ad7a1bd13482c074122d0e51de37818d78398"},
     "glut": {"added": "2019-10-21", "updated": "2023-06-16", "commit": "f92324261df2603333ea21c8e9850ff98432776f"},
     "goldeneye": {"added": "2021-07-05", "updated": "2025-03-02", "commit": "4ee39479fb20be3ba3e43f5c940bafb9065ca46b"},
-    "grains": {"added": "2026-08-21", "updated": "2026-11-24", "commit": "07944d1a2c342400bb921a591b32d272bb860622"},
+    "grains": {"added": "2026-08-21", "updated": "2026-11-29", "commit": "3ac52dd4d9b83796315327ce7877dfe3ae93fe6e"},
     "graintopia": {"added": "2023-05-13", "updated": "2026-07-20", "commit": "2c7efd88adf1b847cdff00cfdb166fdeb8b6953c"},
     "granchild": {"added": "2021-02-20", "updated": "2022-08-03", "commit": "124adb1c96d3c59a15d03f5c070610456405d7fb"},
     "grd": {"added": "2020-06-23", "updated": "2024-02-05", "commit": "8b6a64e5579fd2f4f8ab1162580647c19dbf26b2"},
@@ -156,7 +156,7 @@
     "kreislauf": {"added": "2021-10-09", "updated": "2022-01-15", "commit": "5bd60ba1391ff5a6f59f9955b9749ed6e87f8cf0"},
     "kria_midi": {"added": "2019-10-21", "updated": "2020-05-25", "commit": "c388e56618826ff233842d5389e4f0bb110cb8c3"},
     "krill": {"added": "2022-05-08", "updated": "2023-05-16", "commit": "2a76acea3b2478f2ef8aab2affba79dec41856c9"},
-    "l_ll__l_": {"added": "2022-09-12", "updated": "2023-05-16", "commit": "86a2d96f446531f593538d79a60498fcb1bd295e"},
+    "l_ll__l_": {"added": "2022-09-12", "updated": "2026-11-28", "commit": "18ac17b8f28ebfc73947bc9904e4845ccda09d33"},
     "lamellae": {"added": "2024-11-19", "updated": "2025-01-18", "commit": "8aeb6aac101663f60cd3decc1871ff5456b99cb6"},
     "lamination": {"added": "2022-09-27", "updated": "2025-01-12", "commit": "2f87c2bc9f897c690f90baa2da955217016b7bb1"},
     "larc": {"added": "2020-12-28", "updated": "2021-02-01", "commit": "0ebb533462fc6c72fb85ff71fc04c02e114a90a7"},
