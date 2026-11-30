@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -212,7 +212,7 @@
     "nc01-drone": {"added": "2020-01-18", "updated": "2020-04-22", "commit": "e3a83d6d7189a00b1b34d37eba8556a670568e4f"},
     "nc02-rs": {"added": "2020-04-26", "updated": "2020-06-09", "commit": "c358c4efd21a1a8ea5564bc1be3c1b4a6c2e128e"},
     "nc03-ds": {"added": "2022-08-13", "updated": "2023-02-05", "commit": "1148bcaca5df267a62ab8b9c93ec9a30f541f311"},
-    "ndls": {"added": "2023-05-13", "updated": "2025-05-21", "commit": "eb38732e464a60cd8b3f3a251240aa335fcbe999"},
+    "ndls": {"added": "2023-05-13", "updated": "2026-11-30", "commit": "b2857b44a709e4d548a1d5aa52d846026b0ffd87"},
     "nice-tapes": {"added": "2022-04-24", "updated": "2022-08-11", "commit": "ee8eff72bea95e8c1188a6596d9264cb81a91053"},
     "nisp": {"added": "2019-12-10", "updated": "2022-07-11", "commit": "b4a2c14fba4e53a1883d64fa4e99bddcf0a41ee6"},
     "nmMelodyMagic": {"added": "2021-05-06", "updated": "2021-07-03", "commit": "00c8583d20d4ab6bc26253df41cd297a6eb607e5"},
