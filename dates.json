@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-30",
+  "generated": "2026-12-04",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -358,6 +358,6 @@
     "Ygg": {"added": "2026-03-16", "updated": "2026-04-02", "commit": "7c0ef3c123145d6fb6829d64fc3752e04d4b7dc0"},
     "yggdrasil": {"added": "2020-11-09", "updated": "2023-05-16", "commit": "0991adfd46c77886e82a85056f41b03815a01f97"},
     "zellen": {"added": "2019-10-21", "updated": "2023-02-26", "commit": "355e576cc02a4d7f4af1cc8135c6510bba927f45"},
-    "zxcvbn": {"added": "2022-10-31", "updated": "2024-05-06", "commit": "3dd01360cd8ae8c0d4474fd6fd25138493c19725"}
+    "zxcvbn": {"added": "2022-10-31", "updated": "2026-12-03", "commit": "16cd61e2138e044a5e7639b17efffeaac1b154c6"}
   }
 }
