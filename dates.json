@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -116,7 +116,7 @@
     "glitchlooper": {"added": "2022-04-03", "updated": "2022-03-31", "commit": "140ad7a1bd13482c074122d0e51de37818d78398"},
     "glut": {"added": "2019-10-21", "updated": "2023-06-16", "commit": "f92324261df2603333ea21c8e9850ff98432776f"},
     "goldeneye": {"added": "2021-07-05", "updated": "2025-03-02", "commit": "4ee39479fb20be3ba3e43f5c940bafb9065ca46b"},
-    "grains": {"added": "2026-08-21", "updated": "2026-11-29", "commit": "3ac52dd4d9b83796315327ce7877dfe3ae93fe6e"},
+    "grains": {"added": "2026-08-21", "updated": "2026-12-04", "commit": "e80a887e156adcaf092a16ba7f94e58ca150110f"},
     "graintopia": {"added": "2023-05-13", "updated": "2026-07-20", "commit": "2c7efd88adf1b847cdff00cfdb166fdeb8b6953c"},
     "granchild": {"added": "2021-02-20", "updated": "2022-08-03", "commit": "124adb1c96d3c59a15d03f5c070610456405d7fb"},
     "grd": {"added": "2020-06-23", "updated": "2024-02-05", "commit": "8b6a64e5579fd2f4f8ab1162580647c19dbf26b2"},
@@ -129,7 +129,7 @@
     "groovecats": {"added": "2021-06-18", "updated": "2021-06-26", "commit": "af50ca7414acbc2ab85a6d30433a8b0202d306d8"},
     "grurder": {"added": "2026-04-14", "updated": "2026-04-17", "commit": "daf044e3db0c3f456d36facbe9714eebd1e38014"},
     "hachi": {"added": "2020-11-16", "updated": "2020-12-20", "commit": "e9d807a0a2f501d2dd62f920b615a77fa1ce309b"},
-    "hands": {"added": "2026-09-15", "updated": "2026-10-11", "commit": "08dbe85471b67277297ecb5290d59bbab609fb2b"},
+    "hands": {"added": "2026-09-15", "updated": "2026-12-05", "commit": "58c59e4db6ecc7b6a9f73e7f7b420d81fc94df2e"},
     "haven": {"added": "2019-10-21", "updated": "2020-11-22", "commit": "f8d859f3bb19f60f78dfe2adbbdae1cc5bd5f177"},
     "haze": {"added": "2021-02-20", "updated": "2022-12-11", "commit": "1d91f35d6dc3dcee814919cee1fbf076a62c9036"},
     "here-there": {"added": "2020-09-30", "updated": "2020-10-01", "commit": "1d0bcf5a6be9e7ac1fafa87e066039f6e150c428"},
