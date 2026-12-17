@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13",
+  "generated": "2026-12-17",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -23,7 +23,7 @@
     "automs70": {"added": "2020-12-28", "updated": "2021-05-10", "commit": "8fecaed28a75346ce7049b8f2c77c696eca26e51"},
     "avonlea": {"added": "2025-05-22", "updated": "2025-05-30", "commit": "41a726bf829d8d62faa584d6c4c6d63577d457c9"},
     "awake": {"added": "2019-10-21", "updated": "2026-04-30", "commit": "19c68fef950e2d54bee5add49cd5612074a9a99e"},
-    "awake-ashsynth": {"added": "2026-06-06", "updated": "2026-06-06", "commit": "cb073515b8415f6971871a84050c29747ad7f31b"},
+    "awake-ashsynth": {"added": "2026-06-06", "updated": "2026-12-17", "commit": "3149ede10d4096b7be90d9f2134219fff3a39bba"},
     "awake-passersby": {"added": "2020-01-05", "updated": "2021-07-03", "commit": "ea721d8fd3683b3dd6d082389b713bf92b22c58e"},
     "awake-rings": {"added": "2019-11-07", "updated": "2022-03-24", "commit": "d5df0b6a92d215da28e5b94df2f8cc2193c8cfa9"},
     "b-b-b-b-beat": {"added": "2020-08-06", "updated": "2026-10-17", "commit": "1684c80c4c6068bcb475644965137f1a7fbda38a"},
