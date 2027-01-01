@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-28",
+  "generated": "2027-01-01",
   "scripts": {
     "32-harmony": {"added": "2026-04-17", "updated": "2026-09-05", "commit": "7f088b4797e4075adcd414c25b371740e5c65a31"},
     "3d": {"added": "2021-05-11", "updated": "2021-05-27", "commit": "b8b9dc8a10b48d15ada9a9926b04e1bdf4ef516f"},
@@ -13,6 +13,7 @@
     "acrostic": {"added": "2022-02-22", "updated": "2026-10-18", "commit": "d3aee8c0937e566df41146835ccb58d0f0cea721"},
     "amen": {"added": "2021-04-08", "updated": "2024-06-21", "commit": "630bf8c0a275236353e64a3b106d6d56ffdb77b3"},
     "amenbreak": {"added": "2022-12-17", "updated": "2024-09-28", "commit": "14f591bfb0dee0cdc6eb65adf75866b03280072b"},
+    "anima": {"added": "2026-12-31", "updated": "2026-12-31", "commit": "7d34d71adf168d58d137eb6c0d0c83b36aa56f54"},
     "animator": {"added": "2020-01-06", "updated": "2021-07-22", "commit": "2a33fa8eabe010f73ed36f3b86c9d00b6a5917dd"},
     "arcify": {"added": "2019-10-21", "updated": "2019-09-12", "commit": "d6b6c98f358735bd048bfc88dcc7064e1c80ea7a"},
     "arcologies": {"added": "2020-08-29", "updated": "2026-03-23", "commit": "06960f3c415bd845f18c38488ee3617fe9058c83"},
@@ -295,6 +296,7 @@
     "shapes": {"added": "2021-05-14", "updated": "2022-03-12", "commit": "b42eb0e177a581bf147581505511db9715c94456"},
     "shfts": {"added": "2019-10-21", "updated": "2019-12-04", "commit": "58cb7ee9bdaaa96c9713a744d7bc042b14eecc65"},
     "shnthsalslied": {"added": "2022-10-31", "updated": "2022-10-29", "commit": "d8247a4741ca300f67ecfb07925e443b5708413b"},
+    "shoal": {"added": "2026-12-31", "updated": "2026-12-16", "commit": "9f5ead7320356aea026c68bc7f683bc8c6e684d5"},
     "showers": {"added": "2020-04-25", "updated": "2020-11-17", "commit": "4dccf5db13d97ca1476b00ceace36b2c1f0d6868"},
     "sidvagn": {"added": "2026-02-12", "updated": "2026-10-27", "commit": "d896b47b0ae5ee03e9745ffa132d6e43b434f603"},
     "silos": {"added": "2021-04-10", "updated": "2023-11-09", "commit": "198364feca6e903898e52128b5e958bd559b0cb5"},
